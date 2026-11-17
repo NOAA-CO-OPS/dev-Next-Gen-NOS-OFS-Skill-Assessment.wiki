@@ -1,3 +1,5 @@
+_**Time to budget for completing these tasks:** Could be as quick as 15-30 minutes-- if you have done this before, so it's a routine step for you, you already have all the permissions, etc. Could be up to a few hours-- if you are unfamiliar with the steps, must request permissions, etc._
+
 Releases are published from the **dev fork** to the **public repository** on a regular schedule. A release is not a single action — it is a version bump, preparing the release notes, a code merge across two repositories, a tagged GitHub release (included posting the prepared release notes), and a wiki republish, in that order.
 
 This page covers the whole sequence. For the wiki step specifically, see [Syncing the Wiki to the Public Repository](G.-Syncing-the-Wiki-to-the-Public-Repository).
